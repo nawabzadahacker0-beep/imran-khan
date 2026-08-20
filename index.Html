@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Imran Khan - Life & Sketch Book</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Poppins:wght@300;400;600&display=swap');
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: #1a1a1a;
+            font-family: 'Poppins', sans-serif;
+            color: #333;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 20px;
+        }
+
+        /* Print Settings */
+        @media print {
+            body {
+                background: none;
+                padding: 0;
+            }
+            .no-print {
+                display: none;
+            }
+            .page {
+                box-shadow: none !important;
+                margin: 0 !important;
+                page-break-after: always;
+            }
+        }
+
+        /* Page Layout A4 */
+        .page {
+            width: 210mm;
+            height: 297mm;
+            background: #fff;
+            margin-bottom: 30px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+            padding: 40px;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            overflow: hidden;
+        }
+
+        /* FRONT COVER */
+        .front-cover {
+            background: linear-gradient(135deg, #0b3d0b 0%, #000000 100%);
+            color: #fff;
+            border: 8px solid #d4af37;
+            text-align: center;
+        }
+
+        .cover-title {
+            font-family: 'Cinzel', serif;
+            font-size: 28pt;
+            color: #d4af37;
+            margin-top: 20px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .cover-subtitle {
+            font-size: 14pt;
+            color: #ccc;
+            margin-bottom: 20px;
+        }
+
+        .cover-image-container {
+            width: 80%;
+            height: 380px;
+            margin: 0 auto;
+            border: 4px solid #d4af37;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(212, 175, 55, 0.3);
+        }
+
+        .cover-image-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .cover-details {
+            margin-top: 30px;
+            font-size: 14pt;
+        }
+
+        .cover-details p {
+            margin: 10px 0;
+        }
+
+        .developer-tag {
+            font-size: 10pt;
+            color: #d4af37;
+            position: absolute;
+            bottom: 20px;
+            right: 40px;
+        }
+
+        /* INNER PAGE */
+        .inner-page {
+            border: 2px solid #333;
+            background-color: #fcfcfc;
+        }
+
+        .page-header {
+            display: flex;
+            justify-content: space-between;
+            border-bottom: 2px solid #0b3d0b;
+            padding-bottom: 10px;
+            font-weight: 600;
+            font-size: 12pt;
+        }
+
+        .sketch-area {
+            width: 100%;
+            height: 380px;
+            border: 2px dashed #888;
+            border-radius: 8px;
+            margin: 20px 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #fafafa;
+            position: relative;
+        }
+
+        .sketch-placeholder {
+            color: #aaa;
+            font-size: 14pt;
+            text-align: center;
+        }
+
+        .writing-lines {
+            flex-grow: 1;
+            background: repeating-linear-gradient(
+                transparent,
+                transparent 27px,
+                #ccc 28px
+            );
+            line-height: 28px;
+            font-size: 12pt;
+            padding: 0 5px;
+        }
+
+        .page-footer {
+            display: flex;
+            justify-content: space-between;
+            border-top: 1px solid #ccc;
+            padding-top: 10px;
+            font-size: 10pt;
+            color: #666;
+        }
+
+        /* BACK COVER */
+        .back-cover {
+            background: linear-gradient(135deg, #000000 0%, #0b3d0b 100%);
+            color: #fff;
+            border: 8px solid #d4af37;
+            text-align: center;
+            justify-content: center;
+        }
+
+        .quote-box {
+            border-left: 4px solid #d4af37;
+            border-right: 4px solid #d4af37;
+            padding: 20px;
+            margin: 40px;
+            font-style: italic;
+            font-size: 14pt;
+        }
+
+        /* Print Button Style */
+        .btn-print {
+            padding: 12px 25px;
+            background-color: #d4af37;
+            color: #000;
+            font-weight: bold;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-bottom: 20px;
+            font-size: 14pt;
+        }
+        .btn-print:hover {
+            background-color: #fff;
+        }
+    </style>
+</head>
+<body>
+
+    <button class="btn-print no-print" onclick="window.print()">Print / Save as PDF</button>
+
+    <!-- ==================== FRONT COVER ==================== -->
+    <div class="page front-cover">
+        <div>
+            <!-- BOOK NAME (Aap change kar sakte hain) -->
+            <h1 class="cover-title">KAPTAAN: ...</h1>
+            <p class="cover-subtitle">The Life & Journey of Imran Khan</p>
+        </div>
+
+        <div class="cover-image-container">
+            <!-- Front Photo -->
+            <img src="https://upload.wikimedia.org/wikipedia/commons/f/f0/Imran_Khan_smiling.jpg" alt="Imran Khan Front Photo">
+        </div>
+
+        <div class="cover-details">
+            <p><strong>Writer Name:</strong> ...</p>
+            <p><strong>Date:</strong> ...</p>
+        </div>
+
+        <div class="developer-tag">
+            Developed by: Nawabzada
+        </div>
+    </div>
+
+    <!-- ==================== INNER PAGE (Page 1) ==================== -->
+    <div class="page inner-page">
+        <div class="page-header">
+            <span>Book Name: ...</span>
+            <span>Date: ...</span>
+        </div>
+
+        <!-- Sketch Area -->
+        <div class="sketch-area">
+            <span class="sketch-placeholder no-print">Draw / Sketch Imran Khan Here</span>
+        </div>
+
+        <!-- Writing Area -->
+        <div class="writing-lines" contenteditable="true">
+            <!-- Writer yahan type ya print k baad hand-write kar sakta hai -->
+        </div>
+
+        <div class="page-footer">
+            <span>Developer: Nawabzada</span>
+            <span>Page No: ...</span>
+        </div>
+    </div>
+
+    <!-- ==================== BACK COVER ==================== -->
+    <div class="page back-cover">
+        <div class="cover-image-container" style="height: 250px; width: 60%;">
+            <!-- Back Photo -->
+            <img src="https://upload.wikimedia.org/wikipedia/commons/e/ea/Imran_Khan_2018.jpg" alt="Imran Khan Back Photo">
+        </div>
+
+        <div class="quote-box">
+            "Compromise for your dream but NEVER compromise on your dream."
+            <br><br>
+            <strong>- Imran Khan</strong>
+        </div>
+
+        <h2 style="color: #d4af37; font-family: 'Cinzel', serif;">THE END</h2>
+
+        <div class="developer-tag" style="position: relative; right: 0; margin-top: 20px;">
+            Designed & Developed by: <strong>Nawabzada</strong>
+        </div>
+    </div>
+
+</body>
+</html>
